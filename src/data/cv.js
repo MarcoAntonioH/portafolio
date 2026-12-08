@@ -9,7 +9,7 @@ export const profile = {
   cv: "CV_Marco_Huaman.pdf",
   phone: "+51 955 248 849",
   // Pon aquí la URL de Vercel cuando la tengas; aparecerá en el CV en PDF
-  website: "",
+  website: "https://portafolio-marcodev.vercel.app/",
   links: {
     github: "https://github.com/MarcoAntonioH",
     linkedin: "https://www.linkedin.com/in/marco-huaman-garamende-27289b35a",
